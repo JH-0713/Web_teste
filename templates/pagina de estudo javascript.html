@@ -4,19 +4,25 @@
     <meta charset="UTF-8">
     <title>Javascript</title>
     <link rel="stylesheet" href="/static/css/style.css">
-
 </head>
 <body>
 
 <h1 id="titulo"></h1>
 
-<button type="button" onclick="myFuncao()">Mudar Texto</button>
-<button type="button" onclick="myFuncaoVoltar()">Voltar Texto</button>
-<br><br>
-<button type="button" onclick="myAlert()">Clique Aqui</button>
-<button type="button" onclick="window.print()">Print Tela</button>
-<br><br>
+<div class="main-botoes">
+    <button type="button" onclick="myFuncao()">Mudar Texto</button>
+    <button type="button" onclick="myFuncaoVoltar()">Voltar Texto</button>
+    <button type="button" onclick="myAlert()">POP UP</button>
+    <button type="button" onclick="window.print()">Print Tela</button>
+</div>
+<hr>
 <h1 id="variaveis"></h1>
+<h3 id="v_texto"></h3>
+<h3 id="v_num"></h3>
+<h3 id="v_tipos"></h3>
+<button type="button" onclick="mudarVar()">Mudar Valor</button>
+<button type="button" onclick="voltarVar()">Voltar Valor</button>
+
 
 <script src="/static/js/script.js"></script>
 </body>
